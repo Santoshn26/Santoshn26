@@ -1,48 +1,67 @@
-### Hi there 👋
-![](https://komarev.com/ghpvc/?username=Santoshn26&color=green)
+<div align="center">
 
-<h1 align="center">Hi 👋, Santosh Nc</h1>
+# Hi, I'm Santosh Nc 👋
 
+**DevOps Engineer · Cloud, CI/CD & Automation**
 
+[![Profile Views](https://komarev.com/ghpvc/?username=Santoshn26&color=brightgreen&style=flat-square)](https://github.com/Santoshn26)
+[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://santoshnc.hashnode.dev/)
+[![DEV Community](https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/santoshn26)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:santosh.nc26@gmail.com)
 
-- Im currently working as a  **Devops Engineer**
+</div>
 
-- I write Blogs at <a href="https://dev.to/santoshn26" target="_blank">Dev.to</a> and <a href="https://santoshnc.hashnode.dev/" target="_blank">Hashnode</a>
+---
 
-- How to reach me **santosh.nc26@gmail.com,**
+### 👨‍💻 About Me
 
+- 🛠️ Currently working as a **DevOps Engineer** based in **Bengaluru, India**
+- ⚙️ Experienced in **Azure DevOps**, **CI/CD pipelines**, **Shell & PowerShell scripting**, and **infrastructure automation**
+- 🔒 Passionate about **Linux administration**, **secrets management (HashiCorp Vault)**, and **Infrastructure as Code (Terraform)**
+- ✍️ I share practical DevOps, Linux, and automation guides on [Hashnode](https://santoshnc.hashnode.dev/) and [DEV.to](https://dev.to/santoshn26)
+- 📫 Reach me at **[santosh.nc26@gmail.com](mailto:santosh.nc26@gmail.com)**
 
+---
 
-<h3 align="left">Github Stats:</h3>
+### 🧰 Tech Stack & Tools
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=santoshn26&show_icons=true&theme=dark&locale=en" alt="devarshishimpi" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=santoshn26&theme=dark" alt="santoshn26" /></p>
-
-
-<h3 align="left">Support:</h3>
-If You would like to <a href="https://github.com/sponsors/santoshn26">support me</a> or my work, please use the below links :)
-
-<!--
-**Santoshn26/Santoshn26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://codepen.io/devarshishimpi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="devarshishimpi" height="30" width="40" /></a>
-<a href="https://dev.to/devarshishimpi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="devarshishimpi" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/18622701" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="18622701" height="30" width="40" /></a>
-<a href="https://codesandbox.com/devarshishimpi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="devarshishimpi" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/devarshishimpi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="devarshishimpi" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=azure,aws,terraform,jenkins,linux,ubuntu,bash,powershell,py,nodejs,flask,git&theme=dark" alt="Santoshn26 Tech Stack" />
 </p>
 
+- **Cloud & IaC:** Azure DevOps, AWS, Terraform
+- **CI/CD & Security:** Jenkins, HashiCorp Vault, Git
+- **Scripting & Backend:** Bash / Shell, PowerShell, Python, Node.js, Flask, Swagger
+- **Operating Systems:** Linux (Ubuntu, Rocky Linux)
+
+---
+
+### 📂 Featured Repositories
+
+| Repository | Description |
+| --- | --- |
+| [**AWS_scripts**](https://github.com/Santoshn26/AWS_scripts) | Automation and utility scripts for AWS workflows |
+| [**Terraform_trials**](https://github.com/Santoshn26/Terraform_trials) | Infrastructure as Code (IaC) experiments and configurations using Terraform |
+| [**OpenPassGen**](https://github.com/Santoshn26/OpenPassGen) | Open-source password generator utility |
+| [**Taskmgr**](https://github.com/Santoshn26/Taskmgr) | Task management utility written in Python |
+
+---
+
+### ✍️ Technical Writing
+
+I document real-world troubleshooting, server setups, and automation workflows across:
+- **[Hashnode Blog](https://santoshnc.hashnode.dev/)** — Guides covering Jenkins CI/CD deployments, HashiCorp Vault setup & troubleshooting, Rocky Linux / Ubuntu administration, Git workflows, and Node.js / Swagger APIs
+- **[DEV Community](https://dev.to/santoshn26)** — Practical developer & DevOps tutorials
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Santoshn26&show_icons=true&theme=dark&hide_border=true" alt="Santoshn26's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santoshn26&layout=compact&theme=dark&hide_border=true" alt="Santoshn26's Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Santoshn26&theme=dark&hide_border=true" alt="Santoshn26's GitHub Streak" />
+</p>
