@@ -40,6 +40,7 @@
 
 | Repository | Description |
 | --- | --- |
+| [**the_sorter**](https://github.com/Santoshn26/the_sorter) | Local-first, crash-safe photo & video organizer built with FastAPI, SQLite WAL, QuickTime atom parsing, `fsync` + SHA-256 verified moves, and GitHub Actions CI |
 | [**AWS_scripts**](https://github.com/Santoshn26/AWS_scripts) | Automation and utility scripts for AWS workflows |
 | [**Terraform_trials**](https://github.com/Santoshn26/Terraform_trials) | Infrastructure as Code (IaC) experiments and configurations using Terraform |
 | [**OpenPassGen**](https://github.com/Santoshn26/OpenPassGen) | Open-source password generator utility |
